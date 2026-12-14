@@ -17,7 +17,7 @@ from typing import Any, overload
 
 from celery import Celery
 from celery.app.task import Task
-from kombu import Queue
+from kombu.entity import Queue
 
 from app.core.config import get_settings
 
